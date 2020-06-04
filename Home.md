@@ -12,4 +12,4 @@ Joomla registration form consent message:
 
 String: PLG_SYSTEM_PRIVACYCONSENT_NOTE_FIELD_DEFAULT
 
-Value: `By signing up to this web site and agreeing to the Privacy Policy you agree to this web site storing you informaion. </br>\nThe Privacy Policy can be found <a href="https://www.joomla.org/privacy-policy.html" target="_blank">here</a>`
+Value: `By signing up to this web site and agreeing to the Privacy Policy you agree to this web site storing your information. </br>\nThe Privacy Policy can be found <a class="alert-link" href="https://www.joomla.org/privacy-policy.html" target="_blank">here</a>.`
