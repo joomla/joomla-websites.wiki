@@ -11,25 +11,25 @@ Other locations is also possible, but requires a change in the workflow file.
 
 ```yaml
 api_token_env: CROWDIN_PERSONAL_TOKEN
-# Project Public Identifier: joomla-official-websites
-project_id: 100
+# Project Public Identifier: joomla-xxx-xxx
+project_id: number
 base_path: language
 base_url: "https://joomla.crowdin.com"
 
 preserve_hierarchy: true
 
 files:
-  - source: "/en-GB/en-GB.com_ars.ini"
-    dest: "Joomla! Downloads/en-GB.com_ars.ini"
-    translation: "/%locale%/%locale%.com_ars.ini"
+  - source: "/en-GB/en-GB.com_language.ini"
+    dest: "Joomla! Downloads/en-GB.com_language.ini"
+    translation: "/%locale%/%locale%.com_language.ini"
 
-  - source: "/en-GB/en-GB.page_faqs.ini"
-    dest: "Joomla! Downloads/en-GB.page_faqs.ini"
-    translation: "/%locale%/%locale%.page_faqs.ini"
+  - source: "/en-GB/en-GB.com_language1.ini"
+    dest: "Joomla! Downloads/en-GB.com_language1.ini"
+    translation: "/%locale%/%locale%.com_language1.ini"
 
-  - source: "/en-GB/en-GB.page_technical_requirements.ini"
-    dest: "Joomla! Downloads/en-GB.page_technical_requirements.ini"
-    translation: "/%locale%/%locale%.page_technical_requirements.ini"
+  - source: "/en-GB/en-GB.com_language2.ini"
+    dest: "Joomla! Downloads/en-GB.com_language2.ini"
+    translation: "/%locale%/%locale%.com_language2.ini"
 ```
 
 ## Github Actions workflow file example
