@@ -66,19 +66,22 @@ jobs:
       # Version of the Crowdin Github action to use
       uses: crowdin/github-action@1.0.15
       with:
-        # upload options
+        # Upload sources to Crowdin
         upload_sources: true
-        # upload translations options
-        upload_translations: true
-        # download translations options
-        download_translations: true
+        # Upload translations to Crowdin, only use true at initial run
+        upload_translations: false
+        # Make pull request of Crowdin translations
+        download_translations: false
+        # Download translations with pushing to branch
         push_translations: true
+        # To download translations to the specified version branch
         localization_branch_name: 'l10n_crowdin_translations'
+        # Create pull request after pushing to branch
         create_pull_request: true
         # Configuration file to use
         config: 'crowdin.yml'
-        # Use false for dryrun to stop testing and really use it
-        dryrun_action: true
+        # Use true for dryrun to test the run without actually processing anything
+        dryrun_action: false
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
