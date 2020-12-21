@@ -42,6 +42,9 @@ This file is used within the the Github Actions configuration.
 name: Crowdin Action
 # Controls when the action will run. 
 on:
+  # Triggers the workflow on a schedule
+  schedule:
+    - cron: '15 * * * *'
   # Triggers the workflow on push or pull request events but only for the master branch
   push:
     branches: [ master ]
