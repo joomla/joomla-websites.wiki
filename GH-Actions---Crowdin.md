@@ -86,6 +86,6 @@ jobs:
 ```
 
 ## Github Repostitory secret
-Go to "Settings" - "Secrets" - "New repository secret"
-Use name: CROWDIN_PERSONAL_TOKEN
+Go to "Settings" - "Secrets" - "New repository secret"  
+Use name: CROWDIN_PERSONAL_TOKEN  
 Use value: Received from Crowdin project manager
