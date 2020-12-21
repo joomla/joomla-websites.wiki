@@ -64,7 +64,7 @@ jobs:
     # Runs the Crowdin action command
     - name: crowdin action
       # Version of the Crowdin Github action to use
-      uses: crowdin/github-action@1.0.15
+      uses: crowdin/github-action@1.0.16
       with:
         # Upload sources to Crowdin
         upload_sources: true
