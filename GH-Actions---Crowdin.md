@@ -11,7 +11,7 @@ Other locations is also possible, but requires a change in the workflow file.
 
 ```yaml
 "api_token_env": "CROWDIN_PERSONAL_TOKEN"
-"project_id" : "100"
+"project_id" : "Number"
 "base_path" : "language"
 "base_url" : "https://joomla.crowdin.com"
 
