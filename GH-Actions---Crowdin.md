@@ -10,9 +10,9 @@ This file must be named "crowdin.yml" and be in the root of the repository.
 Other locations is also possible, but requires a change in the workflow file.
 
 ```yaml
-api_token_env: CROWDIN_PERSONAL_TOKEN
 # Project Public Identifier: joomla-xxx-xxx
 project_id: number
+api_token_env: CROWDIN_PERSONAL_TOKEN
 base_path: language
 base_url: "https://joomla.crowdin.com"
 
