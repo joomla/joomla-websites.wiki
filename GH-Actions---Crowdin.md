@@ -64,14 +64,16 @@ jobs:
     # Runs the Crowdin action command
     - name: crowdin action
       # Version of the Crowdin Github action to use
-      uses: crowdin/github-action@1.0.16
+      uses: crowdin/github-action@1.1.0
       with:
         # Upload sources to Crowdin
         upload_sources: true
         # Upload translations to Crowdin, only use true at initial run
         upload_translations: false
-        # Make pull request of Crowdin translations
+        # Download translations from Crowdin
         download_translations: false
+        # Only download translated strings
+        skip_untranslated_strings: true
         # Download translations with pushing to branch
         push_translations: true
         # To download translations to the specified version branch
