@@ -22,6 +22,7 @@ files:
   - source: "/en-GB/en-GB.com_language.ini"
     dest: "Joomla! Downloads/en-GB.com_language.ini"
     translation: "/%locale%/%locale%.com_language.ini"
+    type: joomla
 
   - source: "/en-GB/en-GB.com_language1.ini"
     dest: "Joomla! Downloads/en-GB.com_language1.ini"
