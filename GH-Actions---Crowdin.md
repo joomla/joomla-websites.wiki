@@ -23,6 +23,7 @@ files:
     dest: "Joomla! Downloads/en-GB.com_language.ini"
     translation: "/%locale%/%locale%.com_language.ini"
     type: joomla
+    update_option: update_as_unapproved
 
   - source: "/en-GB/en-GB.com_language1.ini"
     dest: "Joomla! Downloads/en-GB.com_language1.ini"
@@ -74,7 +75,7 @@ jobs:
         # Download translations from Crowdin
         download_translations: false
         # Only download translated strings
-        skip_untranslated_strings: true
+        skip_untranslated_strings: false
         # Download translations with pushing to branch
         push_translations: true
         # To download translations to the specified version branch
